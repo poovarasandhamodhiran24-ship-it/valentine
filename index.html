@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Security Check</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <div class="main-container">
+
+        <!-- The Grid (Round 1 & 2) -->
+        <div class="captcha-modal" id="captcha-modal">
+            <div class="modal-header" id="modal-header">
+                <h3>Select all images of</h3>
+                <h1 id="instruction-text">traffic lights</h1>
+                <p>Click verify once there are none left.</p>
+            </div>
+
+            <div class="grid-container" id="grid">
+            </div>
+
+            <div class="modal-footer">
+                <div class="icons">
+                    <span class="icon-refresh">↺</span>
+                    <span class="icon-audio">🎧</span>
+                    <span class="icon-info">ⓘ</span>
+                </div>
+                <button class="verify-btn" id="verify-btn" disabled>VERIFY</button>
+            </div>
+
+            <div class="error-message hidden" id="error-message">
+                <span>Thappu kuttyyy!😜 Try again!</span>
+            </div>
+        </div>
+
+        <!-- Success -->
+        <div class="success-screen hidden" id="success-screen">
+            <h1>❤️ Happy Valentine's Day! AZHAGII😘❤️</h1>
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
